@@ -1,0 +1,44 @@
+
+.imagemProgramador{
+    border-radius: 25px;
+    display: block;
+    margin: 0 auto;
+}
+.conteinerPai{
+    background-color: aqua;
+}
+.nome{
+    color: blueviolet;
+    margin-left: 25px;
+    
+}
+.biografia{
+    line-height: 25px;
+    margin-left: 30px;
+}
+
+.listaFilmes{
+    color: black;
+}
+
+.filmes{
+    color: blueviolet;
+    line-height: 25px;
+    margin-left: 25px;
+
+}
+
+.musicas{
+    color: blueviolet;
+    margin-left: 25px;
+   
+
+}
+.rodape{
+    background-color: darkgray;
+    color: black;
+    text-align: center;
+    padding: 15px;
+    bottom: 0;
+    width: 100%;
+}
